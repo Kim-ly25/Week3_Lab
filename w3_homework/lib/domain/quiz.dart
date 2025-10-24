@@ -66,14 +66,9 @@ class Answer {
 class Player {
   final String id;
   final String name;
-  int score = 0;
   int point = 0;
 
   Player({String? id, required this.name}) : this.id = id ?? Uuid().v4();
-
-  void updateScore(int score) {
-    this.score += score;
-  }
 
   void updatePoint(int points) {
     this.point += points;
@@ -81,12 +76,11 @@ class Player {
 
   factory Player.fromJson(Map<String, dynamic> json) {
     return Player(id: json['id'], name: json['name'])
-      ..score = json['score'] ?? 0
       ..point = json['point'] ?? 0;
   }
 
   Map<String, dynamic> toJson() {
-    return {'id': id, 'name': name, 'score': score, 'point': point};
+    return {'id': id, 'name': name, 'point': point};
   }
 }
 

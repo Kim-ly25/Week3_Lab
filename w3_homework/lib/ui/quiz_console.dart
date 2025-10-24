@@ -42,16 +42,14 @@ class QuizConsole {
         print('');
       }
       // Calculate score and points for players
-      quiz.players.last.score = quiz.getScoreInPercentage(playerAnswers);
       quiz.players.last.point = quiz.getPoint(playerAnswers);
 
-      print("${quiz.players.last.name}, your score in percentage: ${quiz.players.last.score} %");
       print("${quiz.players.last.name}, your score in points: ${quiz.players.last.point}");
 
-      // Display all players scores
-      for (var player in quiz.players) {
-        print("Player: ${player.name}\t\tScore:${player.score}");
-      }
+      // // Display all players scores
+      // for (var player in quiz.players) {
+      //   print("Player: ${player.name}\t\tScore:${player.score}");
+      // }
     }
 
     print('--- Quiz Finished ---');

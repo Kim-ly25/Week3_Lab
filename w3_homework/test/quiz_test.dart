@@ -64,7 +64,6 @@ main() {
       Answer(question: q1, answerChoice: "4"),
       Answer(question: q2, answerChoice: "8"),
     ];
-    p1.score = quiz.getScoreInPercentage(p1Answers);
     p1.point = quiz.getPoint(p1Answers);
 
     // Player 2 answers
@@ -72,14 +71,11 @@ main() {
       Answer(question: q1, answerChoice: "1"),
       Answer(question: q2, answerChoice: "5"),
     ];
-    p2.score = quiz.getScoreInPercentage(p2Answers);
     p2.point = quiz.getPoint(p2Answers);
 
-    // Check players scores
-    expect(p1.score, equals(100));
+    // Check players point
     expect(p1.point, equals(60));
 
-    expect(p2.score, equals(50));
     expect(p2.point, equals(50));
   });
 }

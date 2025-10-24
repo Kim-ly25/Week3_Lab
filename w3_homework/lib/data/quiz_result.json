@@ -22,13 +22,5 @@
       "goodChoice": "4",
       "points": 1
     }
-  ],
-  "players": [
-    {
-      "id": "de03998d-09b7-47c6-9554-c6fd01a2175d",
-      "name": "Poly",
-      "score": 100,
-      "point": 11
-    }
   ]
 }
